@@ -5,8 +5,8 @@ date: 2026-12-31 13:52 -0800
 ---
 
 Men have no magic to give birth: They invented AI.
-To run away from death and feeling: They transcend themselves to become robots.
-Finally, they become the Mom and the Boy, at the same time.
+To run away from death: They transcend themselves to become robots.
+Finally, they are the Mom and the Boy, at one.
 
 <!--read more-->
 
